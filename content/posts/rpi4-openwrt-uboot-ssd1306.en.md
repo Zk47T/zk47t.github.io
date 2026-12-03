@@ -20,6 +20,7 @@ series_order: 3
 boards:
 - Raspberry Pi 4
 image: /uploads/2026/11/openwrt-rpi4-ssd1306-1.webp
+share_image: /uploads/2026/11/openwrt-rpi4-ssd1306-share.jpg   # preview khi share link (JPEG 1200x630; ảnh .webp thì Facebook hiện logo)
 description: 'Bring up an SSD1306 OLED over I2C inside U-Boot on the Raspberry Pi 4: trace i2c_master_send in Linux to find the BCM2835 I2C driver, port that driver to U-Boot, then add an SSD1306 driver.'
 translation: auto          # dịch từ bản tiếng Việt, chưa review kỹ; sửa trực tiếp file này
 ---

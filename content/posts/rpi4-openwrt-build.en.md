@@ -17,6 +17,7 @@ series_order: 1
 boards:
 - Raspberry Pi 4
 image: /uploads/2026/11/openwrt-rpi4-menuconfig-2.webp
+share_image: /uploads/2026/11/openwrt-rpi4-build-share.jpg   # preview khi share link (JPEG 1200x630; ảnh .webp thì Facebook hiện logo)
 description: 'Build OpenWrt from source for the Raspberry Pi 4 (bcm2711), preconfigure a static IP on eth0 so you can SSH and SCP into the board, then flash the image to an SD card with dd.'
 translation: auto          # dịch từ bản tiếng Việt, chưa review kỹ; sửa trực tiếp file này
 ---

@@ -19,6 +19,7 @@ series_order: 2
 boards:
 - Raspberry Pi 4
 image: /uploads/2026/11/openwrt-rpi4-uboot-boot-log.webp
+share_image: /uploads/2026/11/openwrt-rpi4-uboot-share.jpg   # preview khi share link (JPEG 1200x630; ảnh .webp thì Facebook hiện logo)
 description: 'Put U-Boot between the Raspberry Pi firmware and the OpenWrt Linux kernel on a Pi 4: edit config.txt, create a separate defconfig and device tree, write bootargs and bootcmd by hand instead of bootstd, and fix the MMC alias so U-Boot finds the SD card.'
 translation: auto          # dịch từ bản tiếng Việt, chưa review kỹ; sửa trực tiếp file này
 ---
